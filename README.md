@@ -1,6 +1,6 @@
 # Sifat Ahmed’s studio
 
-[Live portfolio](https://sifat-studio.sifat.codes/) · [Desktop](docs/studio.jpg) · [Mobile](docs/phone.jpg)
+[Live portfolio](https://sifat-studio.sifat.codes/) · [Desktop](docs/studio.jpg) · [Mobile](docs/phone.jpg) · [MIT license](LICENSE)
 
 ![The evening workspace](docs/studio.jpg)
 
@@ -63,4 +63,12 @@ blender -b -t 8 --factory-startup -P tools/studio.py -- day
 npm run compress
 ```
 
-The desktop wallpaper, editor and printed notes are created by tools/details.mjs. The window backgrounds are synthetic views of Dhaka. Their creation prompts are in [art/PROMPTS.md](art/PROMPTS.md). Surface maps and the studio environment are from [Poly Haven](https://polyhaven.com/) under CC0. Basis Universal is distributed under Apache 2.0. Three.js, Inter and IBM Plex Mono retain their respective licenses. The portrait, portfolio text and application captures belong to Sifat Ahmed.
+The desktop wallpaper, editor and printed notes are created by tools/details.mjs. The window backgrounds are synthetic views of Dhaka. Their creation prompts are in [art/PROMPTS.md](art/PROMPTS.md).
+
+## License
+
+Copyright © 2026 Sifat Ahmed. The original source code, including the Blender scene scripts, is available under the [MIT License](LICENSE). Keep the copyright and license notice with copies of the code.
+
+Sifat Ahmed reserves the rights to his portrait, personal writing, branding and application screenshots. These materials are excluded from the MIT license. When adapting the portfolio, replace them and the contact details with your own.
+
+Surface maps and the studio environment are from [Poly Haven](https://polyhaven.com/) under CC0. Third-party components retain their own licenses, including [Basis Universal](docs/BASIS-LICENSE.txt), [Three.js](docs/THREE-LICENSE.txt), [Inter](docs/INTER-LICENSE.txt), [IBM Plex Mono](docs/PLEX-LICENSE.txt) and [GSAP](https://gsap.com/standard-license/).

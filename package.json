@@ -2,6 +2,14 @@
   "name": "sifat-studio",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
+  "author": "Sifat Ahmed",
+  "description": "Sifat Ahmed’s interactive 3D developer portfolio with a Blender studio, Next.js and React Three Fiber",
+  "homepage": "https://sifat-studio.sifat.codes/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hellosifat-dev/sifat-studio.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
